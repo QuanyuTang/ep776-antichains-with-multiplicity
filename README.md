@@ -1,6 +1,6 @@
 # EP776: Antichains with Multiplicity — data & scripts
 
-This repository contains the computational data and verification scripts accompanying an upcoming paper by Yixin He and Quanyu Tang.
+This repository contains the computational data and verification scripts accompanying a paper by Yixin He and me: <a href="https://arxiv.org/abs/2602.09803">arXiv:2602.09803</a>.
 
 The goal of these files is to make the appendix constructions and the small-`r` computational checks fully reproducible.
 
